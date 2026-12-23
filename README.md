@@ -129,19 +129,25 @@ Returns `200` with `"status": "cancelled"`. The event is back to 3 seats. Cancel
 - Successful reservation (201 Created)
 
 Event creation: ```curl -X POST 'http://127.0.0.1:8000/api/events/' -H 'Content-Type: application/json' -d '{"title":"PyCon India 2025","venue":"NIMHANS Convention Centre, Bangalore","date":"2025-09-20","total_seats":3,"available_seats":3,"status":"upcoming"}'```
-  <img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/d6f7c0d8-a39e-4eca-a5d4-81d5d1b15f0e" />
+
+
+<img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/d6f7c0d8-a39e-4eca-a5d4-81d5d1b15f0e" />
 
 Reserve Seats: ```curl -X POST 'http://127.0.0.1:8000/api/reservations/' -H 'Content-Type: application/json' -d '{"event":1,"attendee_name":"Priya Sharma","attendee_email":"priya@example.com","seats_reserved":2}'```
 
-  <img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/a88ef6ff-5551-4baa-ae7a-935a2e3edb9e" />
+
+<img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/a88ef6ff-5551-4baa-ae7a-935a2e3edb9e" />
 
 - Overbooking failure (400 Bad Request)
-  <img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/51709c32-e99d-4d3a-ab1a-92afb025d321" />
+
+
+<img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/51709c32-e99d-4d3a-ab1a-92afb025d321" />
 
   
 - Successful cancellation
-  ```curl -X POST 'http://127.0.0.1:8000/api/reservations/1/cancel/'```
-  <img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/57c3ae2c-11a3-4f87-b770-739f20bd3f0b" />
+ ```curl -X POST 'http://127.0.0.1:8000/api/reservations/1/cancel/'```
+
+<img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/57c3ae2c-11a3-4f87-b770-739f20bd3f0b" />
 
 
 ## Design decision
